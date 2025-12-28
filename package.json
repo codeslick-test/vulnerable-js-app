@@ -1,0 +1,16 @@
+{
+  "name": "vulnerable-js-app",
+  "version": "1.0.0",
+  "description": "Intentionally vulnerable JavaScript app for CodeSlick testing",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.0",
+    "mysql": "^2.18.1"
+  },
+  "keywords": ["vulnerable", "testing", "security", "codeslick"],
+  "author": "CodeSlick Team",
+  "license": "MIT"
+}
